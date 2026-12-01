@@ -20,16 +20,17 @@ _GWTC-5.0: Constraints on the Cosmic Expansion Rate and Modified Gravitational-w
 _Emergent structure in the binary black hole mass distribution and implications for population-based cosmology_,
 [[arXiv:2604.14290](https://arxiv.org/abs/arXiv:2604.14290)]
 
-1. D. Laghi, N. Tamanini, A. Sesana, J. Gair, E. Barausse, C. Caprini, W. Del Pozzo, A. Mangiagli and S. Marsat,
-   _Reducing cosmological degeneracies by combining multiple classes of LISA gravitational-wave standard sirens_,
-   [[arXiv:2603.23612](https://arxiv.org/abs/arXiv:2603.23612)]
-
 1. T. Bertheas, V. Gennari and N. Tamanini,
 _Towards a few percent measurement of the Hubble constant with the current network of gravitational wave detectors without using electromagnetic information_,
 [[arXiv:2508.19331](https://arxiv.org/abs/arXiv:2508.19331)]
 
 
 ### Publications in peer-review journals (short author-list / small collaborations)
+
+1. D. Laghi, N. Tamanini, A. Sesana, J. Gair, E. Barausse, C. Caprini, W. Del Pozzo, A. Mangiagli and S. Marsat,
+   _Reducing cosmological degeneracies by combining multiple classes of LISA gravitational-wave standard sirens_,
+   Accepted by PRD (2026)
+   [[arXiv:2603.23612](https://arxiv.org/abs/arXiv:2603.23612)]
 
 1. T. Bertheas, V. Gennari, D. Steer and N. Tamanini,
 _Spectral sirens cosmology from binary black holes populations with sharper mass features_,
