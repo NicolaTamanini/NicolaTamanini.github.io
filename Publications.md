@@ -8,6 +8,11 @@ Here you can find all my publications and links to their records on the most com
 
 ### Recent preprints
 
+1. Z. Wu, M. Piarulli, S. Marsat, N. Tamanini,
+_Gravitational-wave detection of LISA massive black hole hierarchical triples via line-of-sight acceleration_,
+[[2611.41749](https://arxiv.org/abs/2611.41749)]
+
+
 1. D. Blas et al.,
 _GUEST: Gravitational Universe Exploration with Satellite Tracking. A passive satellite laser-ranging mission for the dark gravitational Universe_,
 [[arXiv:2607.18390](https://arxiv.org/abs/arXiv:2607.18390)]
