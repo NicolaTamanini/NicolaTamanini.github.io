@@ -12,14 +12,9 @@ Here you can find all my publications and links to their records on the most com
 _Gravitational-wave detection of LISA massive black hole hierarchical triples via line-of-sight acceleration_,
 [[2611.41749](https://arxiv.org/abs/2611.41749)]
 
-
 1. D. Blas et al.,
 _GUEST: Gravitational Universe Exploration with Satellite Tracking. A passive satellite laser-ranging mission for the dark gravitational Universe_,
 [[arXiv:2607.18390](https://arxiv.org/abs/arXiv:2607.18390)]
-
-1. [LIGO Scientific, VIRGO and KAGRA],
-_GWTC-5.0: Constraints on the Cosmic Expansion Rate and Modified Gravitational-wave Propagation_,
-[[arXiv:2605.27227](https://arxiv.org/abs/arXiv:2605.27227)]
 
 1. V. Gennari, T. Bertheas and N. Tamanini,
 _Emergent structure in the binary black hole mass distribution and implications for population-based cosmology_,
@@ -372,6 +367,11 @@ Proceedings of the 13th Marcell Grossmann Meeting, [[doi:10.1142/9789814623995_0
 
 
 ### LVK collaboration papers (non-negligible personal contribution)
+
+1. [LIGO Scientific, VIRGO and KAGRA],
+_GWTC-5.0: Constraints on the Cosmic Expansion Rate and Modified Gravitational-wave Propagation_,
+Accepted by ApJL (2026)
+[[arXiv:2605.27227](https://arxiv.org/abs/arXiv:2605.27227)]
 
 1. [LIGO Scientific, VIRGO and KAGRA],
 _GWTC-4.0: Constraints on the Cosmic Expansion Rate and Modified Gravitational-wave Propagation_,
