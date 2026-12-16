@@ -8,6 +8,10 @@ Here you can find all my publications and links to their records on the most com
 
 ### Recent preprints
 
+1. [LIGO Scientific, VIRGO and KAGRA],
+_GWTC-6: Constraints on the Cosmic Expansion Rate and Modified Gravitational-Wave Propagation_,
+[[arXiv:2612.23218](https://arxiv.org/abs/2612.23218)]
+
 1. Z. Wu, M. Piarulli, S. Marsat, N. Tamanini,
 _Gravitational-wave detection of LISA massive black hole hierarchical triples via line-of-sight acceleration_,
 [[2611.41749](https://arxiv.org/abs/2611.41749)]
@@ -400,6 +404,18 @@ Astrophys. J. 871 (2019) L13
 
 
 ### LVK and Virgo collaboration papers (negligible personal contribution)
+
+1. [LIGO Scientific, VIRGO and KAGRA],
+_GWTC-6.0: Observations Up to the End of the Fourth LIGO-Virgo-KAGRA Observing Run_,
+[[arXiv:2612.23563](https://arxiv.org/abs/2612.23563)]
+
+1. [LIGO Scientific, VIRGO and KAGRA],
+_Open Data from LIGO, Virgo, and KAGRA through the End of the Fourth Observing Run_,
+[[arXiv:2612.24172](https://arxiv.org/abs/2612.24172)]
+
+1. [LIGO Scientific, VIRGO and KAGRA],
+_GWTC-6.0: Population Properties of Merging Compact Binaries_,
+[[arXiv:2612.23189](https://arxiv.org/abs/2612.23189)]
 
 1. A. G. Abac et al. [LIGO Scientific, VIRGO and KAGRA],
 _Search for Compact Binary Coalescences with Sub-solar Mass Components in Data from the Second Part of LIGO-Virgo-KAGRA's Fourth Observing Run_,
